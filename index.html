@@ -7,7 +7,7 @@
     content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="ie=edge" />
   <title>Mesto</title>
-  <script type="module" crossorigin src="./assets/index-CnIQtfWC.js"></script>
+  <script type="module" crossorigin src="./assets/index-BkjCmCvz.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-D2z4Cjqv.css">
 </head>
 
@@ -66,12 +66,12 @@
             <input name="place-name" id="place-name" class="popup__input popup__input_type_card-name"
               placeholder="Название"
               data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы" minlength="2"
-              maxlength="40" pattern="^[a-z A-Z а-я А-Я \- \s]+$" />
+              maxlength="30" pattern="^[a-z A-Z а-я А-Я \- \s]+$" required />
             <span class="popup__error" id="place-name-error"></span>
           </label>
           <label class="popup__label">
             <input name="place-link" id="place-link" class="popup__input popup__input_type_url"
-              placeholder="Ссылка на картинку" type="url" />
+              placeholder="Ссылка на картинку" type="url" required />
             <span class="popup__error" id="place-link-error"></span>
           </label>
           <button type="submit" class="button popup__button popup__button_disabled" disabled>
@@ -108,7 +108,7 @@
         <form class="popup__form" name="edit-avatar" novalidate>
           <label class="popup__label">
             <input name="user-avatar" id="user-avatar" class="popup__input popup__input_type_avatar"
-              placeholder="Ссылка на изображение" type="url" />
+              placeholder="Ссылка на изображение" type="url" required />
             <span class="popup__error" id="user-avatar-error"></span>
           </label>
           <button type="submit" class="button popup__button popup__button_disabled" disabled>
@@ -135,7 +135,6 @@
     <li class="places__item card">
       <img class="card__image" src="" alt="" />
       <div class="card__control">
-        <!--<button type="button" class="card__control-button card__control-button_type_info"></button>-->
         <button type="button" class="card__control-button card__control-button_type_delete"></button>
       </div>
       <div class="card__description">
